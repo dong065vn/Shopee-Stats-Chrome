@@ -1,0 +1,1 @@
+var e=`events`;export{e as t};

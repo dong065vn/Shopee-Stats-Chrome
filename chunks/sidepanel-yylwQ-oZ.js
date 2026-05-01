@@ -1,0 +1,1 @@
+import"./_virtual_wxt-html-plugins-BIj0fXWt.js";import{F as e}from"./i18n-7IyfSYHp.js";import{t}from"./App-D5KWef39.js";e(t,{target:document.getElementById(`app`)});
